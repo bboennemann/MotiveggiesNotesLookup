@@ -1,0 +1,124 @@
+.csv-ai-lookup {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+}
+
+.csv-ai-lookup__form {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.csv-ai-lookup__label {
+  font-weight: 600;
+}
+
+.csv-ai-lookup textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.csv-ai-lookup__submit {
+  align-self: start;
+}
+
+.csv-ai-lookup__results {
+  margin-top: 1rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.csv-ai-lookup__item {
+  padding: 0.75rem;
+  border-radius: 6px;
+  background: #fafafa;
+  border: 1px solid #efefef;
+}
+
+.csv-ai-lookup__note {
+  font-style: italic;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.csv-ai-lookup__reason {
+  font-size: 0.95rem;
+  color: #444;
+  margin-bottom: 0.4rem;
+}
+
+.csv-ai-lookup__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+}
+
+.csv-ai-lookup__tag {
+  padding: 0.25rem 0.5rem;
+  background: #f0f4ff;
+  border-radius: 4px;
+}
+
+.csv-ai-lookup__notice {
+  margin-top: 0.5rem;
+  color: #a00;
+}
+
+.csv-ai-lookup__overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+.csv-ai-lookup__overlay.is-active {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.csv-ai-lookup__overlay-box {
+  text-align: center;
+  color: #fff;
+  padding: 1rem 1.5rem;
+  background: rgba(0, 0, 0, 0.35);
+  border-radius: 10px;
+  backdrop-filter: blur(2px);
+}
+
+.csv-ai-lookup__icon {
+  font-size: 3rem;
+  display: inline-block;
+  animation: csv-ai-pulse 1.2s ease-in-out infinite;
+}
+
+.csv-ai-lookup__overlay-text {
+  margin-top: 0.75rem;
+  font-size: 1rem;
+  max-width: 360px;
+}
+
+@keyframes csv-ai-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+}
